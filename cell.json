@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Studio__Production-Office",
+  "title": "Production Office",
+  "topic": "studio",
+  "name": "production-office",
+  "address": "https://production-office.studio.cells.sovereignweb.site",
+  "description": "The standing cell that runs Sovereign Web Studio: the org chart, the slate, decisions, the weekly note for Dinis and the office chronicle.",
+  "lead": "cl-1.head-of-production@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}

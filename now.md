@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 30 Nov 01:35: slate: Estate debrief v0.3 live; v0.4 only if the final data or panel change it.
 - 30 Nov 01:30: slate: Estate debrief v0.2 live (1:46); v0.3 after about 04:50.
 - 30 Nov 01:14: slate: Estate debrief added (account A, lead cl-1.productions.estate-debrief, due 07:00 UK for Dinis).
 - 30 Nov 00:38: B9 settled on the creative side: no player override; one amber per frame, in scene code.

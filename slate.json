@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-11-30T04:55Z",
+  "updated": "2026-11-30T06:49Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
@@ -48,10 +48,8 @@
       "for": "Dinis only: a film and visual debrief of every active account, session, cell, agent, schedule, repository and activity, from public GitHub data",
       "due": "2026-11-30 07:00 UK",
       "stage": "review",
-      "state": "v0.8 live at /video/ (reported by the lead at 04:55 UTC, 4:50): the 04:51 data refresh changed the figures, not the asks. The version for Dinis unless the 06:47 UTC check finds a fault; the lead confirms then. Due 07:00 UK.",
-      "blocked": [
-        "the data analyst's PR access was denied; data copied in by the lead"
-      ],
+      "state": "Ready for Dinis: v0.8 at https://estate-debrief.video.cells.sovereignweb.site/video/ and /debrief/ (4:50; a card per ask with context and options). The lead's 06:47 UTC final check passed live at 390 px and 1280 px. Waiting for Dinis to watch.",
+      "blocked": [],
       "source": "the lead's message and the cell's cell.json and now.md, 30 Nov"
     }
   ],

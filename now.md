@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 30 Nov 06:49: Estate debrief v0.8 ready for Dinis (final check passed 06:47).
 - 30 Nov 04:55: slate: Estate debrief v0.8 (final data) is the candidate for Dinis; confirmed at 06:47.
 - 30 Nov 01:54: slate: Estate debrief v0.6 live (4:50); final check 06:47.
 - 30 Nov 01:48: slate: Estate debrief v0.5 live (wording pass on the ask cards).

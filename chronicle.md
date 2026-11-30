@@ -11,3 +11,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 30 Nov 00:17: Dinis approves the attach of this repository in cl-1.head-of-production's session; the office's files move in. Seats cannot attach it, so only the head of production writes here and seats send their rows by message.
 - 30 Nov 00:16: Dinis Cruz scopes it: "we don't need to change the videos already published"; the direction binds unpublished films only.
 - 30 Nov 00:38: the creative director reads its binding direction for the players: one amber element per frame (fixed in each film's scene code, not the players); the SWS mark never recoloured; the studio line off until Dinis answers on the name. A reading, not a change, so no new yes.
+- 30 Nov 01:14: Estate debrief joins account A's slate (started at Dinis's word via cl-1.maestro, 01:05); v0.1 in review, due 07:00 UK.

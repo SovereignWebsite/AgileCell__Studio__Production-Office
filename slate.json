@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-11-29T23:40Z",
+  "updated": "2026-11-30T00:36Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
@@ -13,13 +13,15 @@
       "lead_session": "session_018yvwtMeUGSGdtyvDtLfot2",
       "requester": "Mondweep Chakravorty (agreed to be named)",
       "stage": "building",
-      "state": "Sprint S1: brief and treatment signed off, claims checked, eight scenes built and v0.1 voiced (vertical), first frames round.",
+      "state": "v0.1 built (1284bce, silent); v0.2 in build with the critic's word fixes and the design round. Creative direction v0.2 binds it (navy, mint, amber).",
       "blocked": [
         "B7 voice: needs MISTRAL_API_KEY in the lead's session",
-        "B13 vault: needs an SG/Send token",
-        "cl-1.design and cl-1.critic homes not attached (add_repo refused)"
+        "Shared player vs the creative direction: player.js draws the caption's current word in amber and the 'Voice made by AI' label at about 17 px, touching the caption box (cl-1.design, film/reviews/v0.1/design.md). Routed to the studio manager (owner of the players under the studio-cell plan): move the film to player2.js or add a per-production option. Waits on the Studio file-ownership agreement with account C."
       ],
-      "source": "the cell's now.md, 29 Nov"
+      "source": "the cell's now.md, 29 Nov",
+      "unblocked": [
+        "B13 vault: cl-1.maestro's sealing steps"
+      ]
     },
     {
       "id": "ssc-folk-heritage",

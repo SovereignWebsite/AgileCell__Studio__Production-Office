@@ -60,6 +60,12 @@
       "column": "todo",
       "what": "Move the studio-cell plan's jobs to the studio manager",
       "owner": "c.productions"
+    },
+    {
+      "id": "B9",
+      "column": "waiting",
+      "what": "Sovereign creation: the shared player's caption highlight and AI label against the creative direction (player2.js or a per-production option)",
+      "owner": "cl-1.studio-manager, with c.productions-studio"
     }
   ]
 }

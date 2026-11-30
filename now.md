@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 30 Nov 01:54: slate: Estate debrief v0.6 live (4:50); final check 06:47.
 - 30 Nov 01:48: slate: Estate debrief v0.5 live (wording pass on the ask cards).
 - 30 Nov 01:44: slate: Estate debrief v0.4 live (4:10, a card per ask, at Dinis's note on v0.2).
 - 30 Nov 01:35: slate: Estate debrief v0.3 live; v0.4 only if the final data or panel change it.

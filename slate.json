@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-11-30T00:36Z",
+  "updated": "2026-11-30T00:37Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
@@ -15,13 +15,13 @@
       "stage": "building",
       "state": "v0.1 built (1284bce, silent); v0.2 in build with the critic's word fixes and the design round. Creative direction v0.2 binds it (navy, mint, amber).",
       "blocked": [
-        "B7 voice: needs MISTRAL_API_KEY in the lead's session",
-        "Shared player vs the creative direction: player.js draws the caption's current word in amber and the 'Voice made by AI' label at about 17 px, touching the caption box (cl-1.design, film/reviews/v0.1/design.md). Routed to the studio manager (owner of the players under the studio-cell plan): move the film to player2.js or add a per-production option. Waits on the Studio file-ownership agreement with account C."
+        "B7 voice: needs MISTRAL_API_KEY in the lead's session"
       ],
       "source": "the cell's now.md, 29 Nov",
       "unblocked": [
         "B13 vault: cl-1.maestro's sealing steps"
-      ]
+      ],
+      "next": "Move to player2.js (the studio manager's reading: it fixes both player points); one phone-size render for the label against the caption box."
     },
     {
       "id": "ssc-folk-heritage",

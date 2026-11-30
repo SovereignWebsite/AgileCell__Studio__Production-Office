@@ -50,9 +50,9 @@
     },
     {
       "id": "B9",
-      "what": "Sovereign creation: the shared player's caption highlight and AI label against the creative direction (player2.js or a per-production option)",
-      "status": "waiting",
-      "owner": "cl-1.studio-manager, with c.productions-studio"
+      "what": "Sovereign creation moves to player2.js (fixes the amber caption and the 17 px label, per the studio manager's code reading); one phone-size render to check the label against the caption box. Open for the creative director: amber on titles, years, numbers in both players",
+      "status": "doing",
+      "owner": "cl-1.productions.sovereign-creation; cl-1.creative-director"
     }
   ]
 }

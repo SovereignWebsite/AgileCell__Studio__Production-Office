@@ -1,14 +1,65 @@
 {
+  "about": "Kanban board of the Production Office. WIP limit: 3 in Doing.",
+  "sprint": {
+    "id": "S1",
+    "goal": "The office stands up: every seat on org.json, account A's films on the slate, the split agreed, the first weekly note.",
+    "started": "2026-11-29T23:40Z"
+  },
   "columns": [
     "todo",
     "doing",
+    "review",
+    "waiting",
     "done"
   ],
   "cards": [
     {
       "id": "B1",
+      "column": "done",
+      "what": "Set up the cell: cell.json, org.json, slate.json, now.md, board.json, chronicle.md",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Push access to this repository for cl-1.head-of-production (Dinis approved the attach, 30 Nov)",
+      "owner": "Dinis Cruz"
+    },
+    {
+      "id": "B3",
+      "column": "waiting",
+      "what": "Agree the account A / account C split with c.productions",
+      "owner": "c.productions"
+    },
+    {
+      "id": "B4",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "Every seat adds or confirms its row in org.json by pull request",
+      "owner": "each seat"
+    },
+    {
+      "id": "B5",
+      "column": "todo",
+      "what": "The slate kept from pipeline.json at every wake",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B6",
+      "column": "todo",
+      "what": "decisions/: Dinis's decisions on the studio, one file each",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B7",
+      "column": "todo",
+      "what": "The first weekly note for Dinis: shipped, waiting, cost per film (with finance)",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Move the studio-cell plan's jobs to the studio manager",
+      "owner": "c.productions"
     }
   ]
 }

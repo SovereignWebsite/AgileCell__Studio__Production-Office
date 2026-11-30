@@ -1,0 +1,66 @@
+{
+  "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
+  "updated": "2026-11-29T23:40Z",
+  "source_pipeline_updated": "2026-11-29 21:40 UTC",
+  "account_a": [
+    {
+      "id": "sovereign-creation",
+      "title": "Sovereign creation",
+      "working_title": "One repository is enough",
+      "account": "A",
+      "repo": "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
+      "lead": "cl-1.productions.sovereign-creation",
+      "lead_session": "session_018yvwtMeUGSGdtyvDtLfot2",
+      "requester": "Mondweep Chakravorty (agreed to be named)",
+      "stage": "building",
+      "state": "Sprint S1: brief and treatment signed off, claims checked, eight scenes built and v0.1 voiced (vertical), first frames round.",
+      "blocked": [
+        "B7 voice: needs MISTRAL_API_KEY in the lead's session",
+        "B13 vault: needs an SG/Send token",
+        "cl-1.design and cl-1.critic homes not attached (add_repo refused)"
+      ],
+      "source": "the cell's now.md, 29 Nov"
+    },
+    {
+      "id": "ssc-folk-heritage",
+      "title": "SSC folk heritage",
+      "account": "C (lead), A (member)",
+      "repo": "SovereignWebsite/AgileCell__Video__SSC-Folk-Heritage",
+      "lead": "c.productions-ssc",
+      "lead_session": "session_01Kw9UwERF3ZpzbbNYGxc5CS",
+      "account_a_member": "cl-1.productions.ssc",
+      "requester": "Mondweep Chakravorty (agreed to be named), for the Seven Sisters Conservatoire",
+      "stage": "review",
+      "state": "Film 1 v0.4 and film 2 (making-of) v0.2 on the site, waiting for Dinis; v0.5 with the OpenRouter voice plays live at /video/#live, needs a render in both formats and a check by ear.",
+      "blocked": [],
+      "source": "the cell's now.md, 29 Nov"
+    }
+  ],
+  "account_c": {
+    "posted": [
+      "session-refresh",
+      "agile-history",
+      "agile-cells",
+      "build-not-run"
+    ],
+    "review": [
+      "social-posting",
+      "dev-debriefs/film-01",
+      "higgsfield-showreel",
+      "newsreel"
+    ],
+    "building": [
+      "web-summit-galaxy (dormant)",
+      "ssc-folk-heritage"
+    ],
+    "treatment": [
+      "abp-film"
+    ],
+    "brief": [
+      "not-an-ai-video",
+      "crm-for-cells",
+      "locked-in-code"
+    ],
+    "note": "Account C's films as pipeline.json lists them; c.productions keeps their detail there."
+  }
+}

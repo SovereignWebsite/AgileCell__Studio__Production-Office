@@ -2,8 +2,51 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
-      "status": "todo"
+      "what": "Set up the cell: cell.json, org.json, slate.json, now.md, board.json, chronicle.md",
+      "status": "done",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B2",
+      "what": "Push access to this repository for cl-1.head-of-production (add_repo refused)",
+      "status": "done",
+      "owner": "Dinis Cruz"
+    },
+    {
+      "id": "B3",
+      "what": "Agree the account A / account C split with c.productions",
+      "status": "waiting",
+      "owner": "c.productions"
+    },
+    {
+      "id": "B4",
+      "what": "Every seat adds or confirms its row in org.json by pull request",
+      "status": "todo",
+      "owner": "each seat"
+    },
+    {
+      "id": "B5",
+      "what": "The slate kept from pipeline.json at every wake",
+      "status": "todo",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B6",
+      "what": "decisions/: Dinis's decisions on the studio, one file each",
+      "status": "todo",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B7",
+      "what": "The first weekly note for Dinis: shipped, waiting, cost per film (with finance)",
+      "status": "todo",
+      "owner": "cl-1.head-of-production"
+    },
+    {
+      "id": "B8",
+      "what": "Move the studio-cell plan's jobs to the studio manager",
+      "status": "todo",
+      "owner": "c.productions"
     }
   ]
 }

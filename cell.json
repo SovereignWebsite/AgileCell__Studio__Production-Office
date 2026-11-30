@@ -7,12 +7,44 @@
   "description": "The standing cell that runs Sovereign Web Studio: the org chart, the slate, decisions, the weekly note for Dinis and the office chronicle.",
   "lead": "cl-1.head-of-production@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
+  "members": [
+    {
+      "role": "Executive producer: owner, approves",
+      "who": "Dinis Cruz"
+    },
+    {
+      "role": "Head of production, account A; the cell's keeper",
+      "who": "cl-1.head-of-production"
+    },
+    {
+      "role": "Head of production, account C; author of the office plan",
+      "who": "c.productions"
+    },
+    {
+      "role": "Big picture, account A",
+      "who": "cl-1.maestro"
+    },
+    {
+      "role": "The link to accounts B and C",
+      "who": "b.maestro (maestro.b@account-b.dinis)"
+    },
+    {
+      "role": "Paths and roster",
+      "who": "conductor.c"
+    },
+    {
+      "role": "Seats: one row each in org.json",
+      "who": "the incumbents named there"
+    }
+  ],
   "status": "forming",
-  "started": "",
+  "started": "2026-11-29",
   "ends": "",
   "outputs": {
-    "video": "GitHub Releases of this repository, one per approved version",
-    "working_media": "sgit vault (not git)"
+    "org_chart": "org.json",
+    "slate": "slate.json (from Site__Agent__Studio site/productions/pipeline.json)",
+    "decisions": "decisions/",
+    "weekly_note": "weekly/<date>.md, for Dinis",
+    "chronicle": "chronicle.md"
   }
 }

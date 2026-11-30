@@ -9,3 +9,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 29 Nov 23:33: the cell's files written: org.json, slate.json (Sovereign creation and SSC folk heritage on account A's slate), board.json. Split with c.productions proposed.
 - 30 Nov 00:15: Dinis Cruz says yes to creative direction v0.2, binding on every film, starting with Sovereign creation in navy, mint and amber (decisions/2026-11-30__creative-direction-v0.2-binding.md).
 - 30 Nov 00:17: Dinis approves the attach of this repository in cl-1.head-of-production's session; the office's files move in. Seats cannot attach it, so only the head of production writes here and seats send their rows by message.
+- 30 Nov 00:16: Dinis Cruz scopes it: "we don't need to change the videos already published"; the direction binds unpublished films only.

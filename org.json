@@ -1,6 +1,6 @@
 {
   "about": "The Production Office org chart, a matrix: a seat is a role, an incumbent is the agent holding it on an account. Each seat has its own repository, so it survives any one session or account. Source: Site__Agent__Studio site/productions/plans/2026-11-29-production-office.md and cl-1.maestro's seat-start.md (29 Nov). 'started' means a session was started by cl-1.maestro; a seat's own row is confirmed when it joins by pull request.",
-  "updated": "2026-11-30T00:17Z",
+  "updated": "2026-11-30T00:18Z",
   "seats": [
     {
       "seat": "Executive producer",
@@ -40,7 +40,7 @@
       ],
       "creative_direction": {
         "document": "Site__Agent__Creative-Director site/factory/dinis-cruz/cl-1/creative-direction.md v0.2",
-        "status": "in force: binding on every film since Dinis's yes, 2026-11-30T00:15Z (ad3e453)",
+        "status": "in force since Dinis's yes, 2026-11-30T00:15Z (ad3e453): binding on unpublished films and versions only; published films unchanged (00:16Z, 1df8b4f)",
         "decision": "decisions/2026-11-30__creative-direction-v0.2-binding.md"
       }
     },

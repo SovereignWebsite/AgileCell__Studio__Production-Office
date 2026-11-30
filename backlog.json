@@ -50,9 +50,9 @@
     },
     {
       "id": "B9",
-      "what": "Sovereign creation moves to player2.js (fixes the amber caption and the 17 px label, per the studio manager's code reading); one phone-size render to check the label against the caption box. Open for the creative director: amber on titles, years, numbers in both players",
+      "what": "Sovereign creation moves to player2.js (fixes the amber caption and the 17 px label); one phone-size render for the label against the caption box. Creative director's reading: no player override; one amber element per frame, fixed in scene code; the SWS mark never recoloured; studio_line false until Dinis answers on the name",
       "status": "doing",
-      "owner": "cl-1.productions.sovereign-creation; cl-1.creative-director"
+      "owner": "cl-1.productions.sovereign-creation"
     }
   ]
 }

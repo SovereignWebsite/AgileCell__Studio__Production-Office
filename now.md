@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 30 Nov 00:38: B9 settled on the creative side: no player override; one amber per frame, in scene code.
 - 30 Nov 00:37: B9: player2.js fixes both points (studio manager, by code reading); the film lead moves to it; amber on titles is the creative director's call.
 - 30 Nov 00:36: slate: Sovereign creation v0.2 in build; the vault is unblocked; the shared player conflicts with the creative direction (B9), routed to the studio manager.
 - 30 Nov 00:18: decision scoped: creative direction v0.2 binds unpublished films only (Dinis, 00:16).

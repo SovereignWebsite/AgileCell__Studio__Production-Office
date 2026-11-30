@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-11-30T01:35Z",
+  "updated": "2026-11-30T01:44Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
@@ -48,7 +48,7 @@
       "for": "Dinis only: a film and visual debrief of every active account, session, cell, agent, schedule, repository and activity, from public GitHub data",
       "due": "2026-11-30 07:00 UK",
       "stage": "review",
-      "state": "v0.3 live at /video/ (01:35 UTC, data 0b5cbe2); the creative director's last note answered. Left: the audience panel's second read and the analyst's final data about 04:50 UTC; a v0.4 only if they change the film. Ready for Dinis by 07:00 UK.",
+      "state": "v0.4 live at /video/ (01:43 UTC, 4:10, data 1f4e83a): the informed-decision version Dinis asked for in his note on v0.2, a card per ask with context and options, mirrored on /debrief/. The analyst's final data by 04:30 UTC; a v0.5 only if it changes the film. Due 07:00 UK.",
       "blocked": [
         "the data analyst's PR access was denied; data copied in by the lead"
       ],

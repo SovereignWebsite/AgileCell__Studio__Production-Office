@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 01:00: cl-1.conductor.studio joins as the studio's front door (Dinis, about 01:00, via cl-1.maestro): in org.json and cell.json; requests/README.md routes new briefs through it. The head of production keeps running production.
 - 1 Dec 00:27: B11: the studio manager's patch for a large "Yours to keep" card on the Studio site, sent to account C (no push on Studio from account A).
 - 1 Dec 00:17: at Dinis's word (relayed): the workflow's own agent writes its brief. The QR handover request is now a placeholder; the template says the requester writes it and how to send it.
 - 1 Dec 00:05: at Dinis's ask (forwarded): requests/README.md, a request-a-production template for workflow films, and a first draft request, the sealed QR handover (requests/2026-12-01__qr-pki-handover.md).

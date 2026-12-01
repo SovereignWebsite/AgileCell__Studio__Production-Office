@@ -17,6 +17,10 @@
       "who": "cl-1.head-of-production"
     },
     {
+      "role": "Studio conductor: the front door for new conversations and briefs",
+      "who": "cl-1.conductor.studio"
+    },
+    {
       "role": "Head of production, account C; author of the office plan",
       "who": "c.productions"
     },

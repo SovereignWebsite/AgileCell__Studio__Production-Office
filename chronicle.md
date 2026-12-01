@@ -14,3 +14,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 30 Nov 01:14: Estate debrief joins account A's slate (started at Dinis's word via cl-1.maestro, 01:05); v0.1 in review, due 07:00 UK.
 - 30 Nov 06:47: Estate debrief v0.8 passes its final check and is ready for Dinis before 07:00 UK, eight versions in under six hours.
 - 1 Dec 00:05: Dinis asks for a brief any session can fill in to request a workflow film; the office adds requests/README.md and a first request, the sealed, expiring QR handover between sessions.
+- 1 Dec 01:00: Dinis Cruz names a studio conductor, cl-1.conductor.studio, as the studio's point of contact for new conversations and briefs; the head of production runs production.

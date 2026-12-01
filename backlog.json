@@ -65,6 +65,12 @@
       "what": "\"Yours to keep\" v0.12 as a large card on the Studio's main site (Dinis's ask, relayed): cl-1.studio-manager's patch (Site__Agent__Studio-Manager 4c70cd2) sent to account C to apply and gate; full check.sh with axe passed on a patched clone, viewed at 390x844 and 1280x800 (studio manager, patch README)",
       "status": "waiting",
       "owner": "c.productions-studio, via b.maestro"
+    },
+    {
+      "id": "B12",
+      "what": "GitHub releases for account A's cells (no account A session can make them): Yours to keep video-v1 now, Estate debrief once v0.17 is approved. Options from a.factory (a cell-template workflow drafting a release on a signed tag, or org apply's credential); fallback: Dinis makes video-v1 by hand from the approved file",
+      "status": "waiting",
+      "owner": "a.factory, then Dinis (via cl-1.maestro)"
     }
   ]
 }

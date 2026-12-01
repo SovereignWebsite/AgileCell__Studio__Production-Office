@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T15:49Z",
+  "updated": "2026-12-01T15:53Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -92,10 +92,11 @@
       "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays (dev e0de560)",
       "lead": "cl-1.productions.padel-plays",
       "stage": "review",
-      "state": "v0.1 built about 16:00 UTC: 4 min 20 s, both cuts, all six talks whole, Site__Sport__Padel unchanged (read at 3cee13ed); manifest digest 7834fbb7...a02f; page https://padel-plays.video.cells.sovereignweb.site/film/. 'Voice made by AI' on the end card only. In review: audience panel, story editor, creative director. For Dinis: Instagram A (full film, followers only), B (six reels about 45 s each) or C (both; the lead recommends C); source Instagram Help Centre, 'Record a reel on Instagram', read 1 Dec: up to 20 min, over 3 min not recommended to new audiences.",
+      "state": "v0.1 built about 16:00 UTC: 4 min 20 s, both cuts, all six talks whole, Site__Sport__Padel unchanged (read at 3cee13ed); manifest digest 7834fbb7...a02f; page https://padel-plays.video.cells.sovereignweb.site/film/. 'Voice made by AI' on the end card only. In review: audience panel, story editor, creative director. For Dinis: Instagram A (full film, followers only), B (six reels about 45 s each) or C (both; the lead recommends C); source Instagram Help Centre, 'Record a reel on Instagram', read 1 Dec: up to 20 min, over 3 min not recommended to new audiences. (15:53) Media: both v0.1 MP4s in the cell's sgit vault with MANIFEST.md, hashes checked by a fresh clone; vault key sealed to cl-1.maestro; no vault id in public files. Story editor's words read: subtitles match the talks; 4 fixes, 3 should-fix.",
       "brief": "decisions/2026-12-01__padel-plays-brief.md",
       "blocked": [
-        "media: the lead makes the cell's sgit vault (no release rights; HTTP 403)",
+        "the site address fails TLS: GitHub still serves its default certificate (being issued; a.factory checking)",
+        "the film's code is not yet on the public dev branch (asked of the lead)",
         "the cell's ABP covers site/** only, not the root state files: asked of Dinis"
       ],
       "source": "cl-1.conductor.studio, 1 Dec",

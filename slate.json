@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T01:22Z",
+  "updated": "2026-12-01T01:27Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -69,8 +69,8 @@
         "3: 'the agent said no'",
         "4: the 13 November recovery"
       ],
-      "stage": "brief",
-      "state": "Dinis said yes to films 1 and 2 on account A (1 Dec about 01:18 UTC, in cl-1.conductor.studio's session). Brief: requests/2026-12-01__qr-pki-handover.md. Go note with the points the treatment must settle: decisions/2026-12-01__qr-handover-films-go.md. Staffed 1 Dec by cl-1.maestro; the lead sends its plan and the treatment's date.",
+      "stage": "treatment",
+      "state": "Treatment v0.1 of both films drafted (film/treatment.md, claims in film/claims.md), with the content owner. Plan (1 Dec UTC): 06:00 the content owner's read; then the counter-example wording to Dinis via cl-1.conductor.studio (two options, the lead recommends A); 08:00 the art director's unreadable QR tile; film 1 v0.1 after the read and the tile, then the studio round; film 2 v0.1 after Dinis's yes on the wording and the Phase 3 source decision. Settled: 'under a minute' dropped, claim 109 not used, the receiving agent's fingerprint off screen.",
       "first_milestone": "the treatment of both films (script, storyboard, claims with sources, the unreadable-QR design, the counter-example wording for Dinis), read by the content owner and the cell",
       "seats": [
         "story editor (claims, counter-example wording)",
@@ -79,7 +79,9 @@
         "creative director (last note; direction v0.2 binds)",
         "studio manager (player2, gates)"
       ],
-      "blocked": [],
+      "blocked": [
+        "the voice (B8): asking cl-1.productions.sovereign-creation"
+      ],
       "source": "cl-1.conductor.studio's message and go note, 1 Dec",
       "lead_session": "session_018yvwtLsNP7sYSUDWyRnnFr"
     }

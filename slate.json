@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T16:26Z",
+  "updated": "2026-12-01T16:29Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -92,7 +92,7 @@
       "repo": "SovereignWebsite/AgileCell__Video__Padel-Plays (dev e0de560)",
       "lead": "cl-1.productions.padel-plays",
       "stage": "review",
-      "state": "v0.5 ready for Dinis (digest a0bbc29f..., commit 3162fe6): full film 4:20 and six one-play cuts of 43 to 54 s, both formats, talks whole, Site__Sport__Padel unchanged; watch at https://padel-plays.video.cells.sovereignweb.site/film/. Reviewed by the audience panel, story editor and creative director. For Dinis: posting A, B or C (lead recommends C); slow motion or highlights; a glossary; series captions if B or C.",
+      "state": "v0.6 ready for Dinis (digest 17a96080..., commit 4f52adb; balanced headline breaks over v0.5): full film 4:20 and six one-play cuts of 43 to 54 s, both formats, talks whole, Site__Sport__Padel unchanged; watch at https://padel-plays.video.cells.sovereignweb.site/film/. Reviewed by the audience panel, story editor and creative director. For Dinis: posting A, B or C (lead recommends C); slow motion or highlights; a glossary; series captions if B or C.",
       "brief": "decisions/2026-12-01__padel-plays-brief.md",
       "blocked": [
         "the cell's ABP covers site/** only, not the root state files: asked of Dinis"

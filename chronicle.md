@@ -21,3 +21,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 1 Dec 01:24: Dinis scopes Sealed secrets films 1 and 2 to one question, how our agents share secrets with PKI and QR codes; browser approval, websites and the cell foundation wait for later films.
 - 1 Dec 01:46: Dinis signs his approval of Yours to keep v0.12 on his iPad through the watch page's browser key; every check passes. The studio's first signed approval through a site.
 - 1 Dec 11:05: Dinis says yes to cl-1.buffer.studio, account A's publisher and post ledger; his SG/Send hand-over of a film counts as his yes to post it.
+- 1 Dec 15:30: Dinis asks for a film of the Padel UK hub's six classic plays, for Instagram, landscape and portrait, built on account B's lesson tour.

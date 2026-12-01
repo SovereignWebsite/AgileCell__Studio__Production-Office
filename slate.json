@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T01:49Z",
+  "updated": "2026-12-01T15:29Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -84,6 +84,21 @@
       ],
       "source": "cl-1.conductor.studio's message and go note, 1 Dec",
       "lead_session": "session_018yvwtLsNP7sYSUDWyRnnFr"
+    },
+    {
+      "id": "padel-plays",
+      "title": "Padel UK: the six classic plays (working title)",
+      "account": "A",
+      "repo": "proposed: SovereignWebsite/AgileCell__Video__Padel-Plays (to be made by the Factory)",
+      "lead": "proposed: cl-1.productions.padel-plays (to be started by cl-1.maestro at Dinis's word)",
+      "stage": "brief",
+      "state": "Dinis's go, about 15:30 UTC via cl-1.conductor.studio. One film of the Padel UK hub's six classic plays exactly as they are: a tile of each, then each play animated with its existing coach's talk, the talk as subtitles. Horizontal first, then vertical. Built read-only from SovereignWebsite/Site__Sport__Padel. Builds on b.padel.studio's lesson-tour v0.1 (account B: four plays, 3 min, captions), not beside it. The talks total about 4 min: check Instagram's reel limit and bring the choice to Dinis; no cutting the talks without his word. Posting by cl-1.buffer.studio on his SG/Send hand-over.",
+      "brief": "decisions/2026-12-01__padel-plays-brief.md",
+      "blocked": [
+        "a cell repository (the Factory)",
+        "a lead session (cl-1.maestro)"
+      ],
+      "source": "cl-1.conductor.studio, 1 Dec"
     }
   ],
   "account_c": {

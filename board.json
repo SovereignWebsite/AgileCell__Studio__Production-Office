@@ -108,6 +108,12 @@
       "column": "waiting",
       "what": "Follow-up treatments (Site__Agent__Story-Editor treatments/2026-12-01__not-one-frame-follow-ups.md): 1 'We counted the AI that wrote it'; 2 'A person joined the AI team' (only when it has happened); 3 'Which one is the AI image?'. With the creative director, then to Dinis; nothing built until he picks. For 1: per-session token usage can be had through each account's maestro (seats' share needs a stated split); account totals are Dinis's; the energy factor must be sourced; pulled only once commissioned",
       "owner": "Dinis (via cl-1.conductor.studio)"
+    },
+    {
+      "id": "B17",
+      "column": "waiting",
+      "what": "Padel plays film (Dinis, 1 Dec 15:30): cell AgileCell__Video__Padel-Plays and lead from cl-1.maestro; builds on b.padel.studio's lesson-tour v0.1; Instagram length question to Dinis",
+      "owner": "cl-1.maestro, a.factory"
     }
   ]
 }

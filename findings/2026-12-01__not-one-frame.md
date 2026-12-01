@@ -42,3 +42,10 @@ Source: Site__Agent__Creative-Director, site/factory/dinis-cruz/cl-1/reading-not
 
 ## Waiting for
 - Figures: Dinis's analytics exports or screenshots, or instagram.c's ledger (asked of account C through cl-1.maestro).
+
+## Follow-up candidates (B16), for Dinis to pick (11:06 UTC)
+Treatments: Site__Agent__Story-Editor, site/factory/dinis-cruz/cl-1/treatments/2026-12-01__not-one-frame-follow-ups.md. Read by the creative director.
+1. **"We counted the AI that wrote it."** The most important follow-up, but only once the numbers exist. The headline is written from the finding (for example "Even counting the AI, it used less.", or that the ranges overlap). The cover shows the two real records, not a chart. Needs the token record (per session, through each account's maestro, with a stated split for seats; account totals are Dinis's) and a sourced energy factor; pulled only once commissioned.
+2. **"A person joined the AI team."** Only after a real event and consent. Frame 0 is the person's seat card among the agents' cards, readable without knowing git.
+3. **"Which one is the AI image?"** The strongest cover and the most direct sequel: a drawn frame against a generated one, settled by the records. Must disclose that the pair was chosen to be hard. Needs the generated frame's rights and Dinis's yes on SR-02 and SR-16.
+- The creative director's view: 3 first, 1 when the numbers exist, 2 when it happens. Open with Dinis: where "Voice made by AI" goes (on screen, or on the credits as he allowed for Sovereign creation).

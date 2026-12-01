@@ -21,9 +21,17 @@ Full text: Site__Agent__Creative-Director, site/factory/dinis-cruz/cl-1/reading-
 - The cover shows the proof, not a symbol of the topic.
 - The panel's cover test adds: "What did you assume, and did the headline change it?"
 
+## The audience panel's round (11:01 UTC; synthetic viewers written by an AI, judging only what is on screen)
+Full round: Site__Agent__Audience-Panel, site/factory/dinis-cruz/cl-1/panel/rounds/2026-12-01__not-one-frame__vs-agile-cells-build-not-run.md. Compared with Agile Cells v0.6 and Build, not run v0.4, using each player's frame 0 (not the cover each platform used).
+- **Cover test (frame 0 in a phone grid):** Not one frame 6 of 6 would tap; Agile Cells 1 of 6; Build, not run 0 of 6.
+- **Why it stops a thumb, in order:** (1) title and cover are one contradiction: "Not one frame is an AI image." (first word amber) over a picture half chalet, half wireframe, with the code that drew it; the only light tile among dark ones. (2) It speaks to the sceptic: opens on the viewer's thought ("You think this was made by AI.") and agrees with the doubt first. (3) One drawn picture per idea, few words, big numbers. (4) It admits its gap on screen ("Not counted yet: the AI that wrote the code... used energy too"). (5) A human last line ("Next, we want to hire people into these teams"). (6) 83 s, vertical first, one idea; Agile Cells is 82 s, so length alone does not explain it.
+- **Why the other two hold less:** Agile Cells' frame 0 is a glowing pentagon with no headline (a mood for people who already care); Build, not run has an almost empty dark frame 0, its contradiction only in the voice, needs vocabulary, 112 s.
+- **Viewer round:** all six finish and can say the point back; they would not believe "560 to 2,600 iPad charges" until the frame names it as an estimate from published measurements (today only in the caption and page).
+- **What it cannot say:** whether the views came from the cover, the title, a platform's recommendation, Dinis's own audience or the day. The panel is written from the studio's audiences, so it favours a cover for a sceptic; not evidence about the public.
+- **For the rules:** open on the viewer's assumption and contradict it in the headline, first word accented; frame 0 shows the proof, not a mood; try a deliberately light tile in a dark feed; say on screen what is not measured; one idea, about 80 s, vertical first, a human last line.
+
 ## The data analyst's table (10:57 UTC)
 [2026-12-01__not-one-frame-figures.md](2026-12-01__not-one-frame-figures.md): the studio's 38 recorded posts by platform and cut, not-an-ai-video's four first. Every figure is **not available**: the public files hold addresses only; Instagram and LinkedIn need a login; watch time and completion are owner-only analytics; its one YouTube read was refused by its permission check. To fill it: Dinis's exports or screenshots (YouTube Studio, LinkedIn, Instagram), each with the time read, or instagram.c's ledger.
 
 ## Waiting for
 - Figures: Dinis's analytics exports or screenshots, or instagram.c's ledger (asked of account C through cl-1.maestro).
-- Why it worked (title, cover, audience, length, format): cl-1.audience-panel.

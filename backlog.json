@@ -83,6 +83,18 @@
       "what": "Browser-key approval as the studio's standard route: proven. Dinis enrolled on his iPad and signed his approval of Yours to keep v0.12 at 01:46:58 UTC; all 8 checks passed (Sovereign-Creation dc36714, film/v0.12/reviews/dinis-cruz.json). Waiting on Dinis's yes or no to making it the standard; if yes, cl-1.studio-manager owns it",
       "status": "waiting",
       "owner": "Dinis (via cl-1.conductor.studio)"
+    },
+    {
+      "id": "B15",
+      "what": "Learn from 'Not one frame is an AI image' (Dinis, 1 Dec 10:47): numbers per platform and cut (data analyst; account C's ledger via cl-1.maestro), why it worked (audience panel, creative director); out: findings/2026-12-01__not-one-frame.md and any cover or title rule change for Dinis's yes",
+      "status": "doing",
+      "owner": "cl-1.head-of-production; cl-1.data-analyst, cl-1.audience-panel, cl-1.creative-director"
+    },
+    {
+      "id": "B16",
+      "what": "Follow-up treatments on the topic (energy of the making, measured; a person hired into a cell; others from the findings), to Dinis via cl-1.conductor.studio; nothing built until he picks one",
+      "status": "todo",
+      "owner": "cl-1.head-of-production"
     }
   ]
 }

@@ -111,9 +111,9 @@
     },
     {
       "id": "B17",
-      "column": "doing",
-      "what": "Padel plays film: cell and lead staffed (cl-1.productions.padel-plays); builds on b.padel.studio's lesson-tour v0.1; Instagram length question to Dinis when checked",
-      "owner": "cl-1.productions.padel-plays"
+      "column": "review",
+      "what": "Padel plays v0.1 (4:20, both cuts, talks whole) in review; for Dinis: Instagram A, B or C, and whether the cell's keeper may change its root state files",
+      "owner": "reviewers; Dinis via cl-1.conductor.studio"
     }
   ]
 }

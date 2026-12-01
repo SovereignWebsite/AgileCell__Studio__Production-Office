@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-11-30T06:49Z",
+  "updated": "2026-12-01T00:05Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
@@ -79,5 +79,15 @@
       "locked-in-code"
     ],
     "note": "Account C's films as pipeline.json lists them; c.productions keeps their detail there."
-  }
+  },
+  "requests": [
+    {
+      "id": "qr-pki-handover",
+      "title": "Sending secrets between sessions as a sealed, expiring QR",
+      "requested_by": "Dinis Cruz (forwarded by cl-1.productions.sovereign-creation, 1 Dec)",
+      "brief": "requests/2026-12-01__qr-pki-handover.md",
+      "stage": "request",
+      "waits_on": "Dinis: yes or no, which account; the workflow's session to fill sections 4 to 6"
+    }
+  ]
 }

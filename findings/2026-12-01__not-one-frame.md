@@ -21,6 +21,9 @@ Full text: Site__Agent__Creative-Director, site/factory/dinis-cruz/cl-1/reading-
 - The cover shows the proof, not a symbol of the topic.
 - The panel's cover test adds: "What did you assume, and did the headline change it?"
 
+## The data analyst's table (10:57 UTC)
+[2026-12-01__not-one-frame-figures.md](2026-12-01__not-one-frame-figures.md): the studio's 38 recorded posts by platform and cut, not-an-ai-video's four first. Every figure is **not available**: the public files hold addresses only; Instagram and LinkedIn need a login; watch time and completion are owner-only analytics; its one YouTube read was refused by its permission check. To fill it: Dinis's exports or screenshots (YouTube Studio, LinkedIn, Instagram), each with the time read, or instagram.c's ledger.
+
 ## Waiting for
-- Numbers per platform and cut, against the studio's other posts (views, watch time, completion, comments): cl-1.data-analyst; account C's figures from instagram.c's ledger through cl-1.maestro.
+- Figures: Dinis's analytics exports or screenshots, or instagram.c's ledger (asked of account C through cl-1.maestro).
 - Why it worked (title, cover, audience, length, format): cl-1.audience-panel.

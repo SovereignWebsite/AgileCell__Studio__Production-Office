@@ -1,7 +1,7 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T01:02Z",
-  "source_pipeline_updated": "2026-11-29 21:40 UTC",
+  "updated": "2026-12-01T01:03Z",
+  "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
       "id": "sovereign-creation",
@@ -60,27 +60,34 @@
       "session-refresh",
       "agile-history",
       "agile-cells",
-      "build-not-run"
-    ],
-    "review": [
+      "build-not-run",
       "social-posting",
       "dev-debriefs/film-01",
-      "higgsfield-showreel",
-      "newsreel"
+      "newsreel",
+      "data-centres/film1",
+      "data-centres/film2",
+      "not-an-ai-video"
     ],
     "building": [
-      "web-summit-galaxy (dormant)",
-      "ssc-folk-heritage"
+      "web-summit-galaxy"
+    ],
+    "review": [
+      "higgsfield-showreel"
     ],
     "treatment": [
       "abp-film"
     ],
     "brief": [
-      "not-an-ai-video",
       "crm-for-cells",
       "locked-in-code"
     ],
-    "note": "Account C's films as pipeline.json lists them; c.productions keeps their detail there."
+    "waiting_on_dinis": [
+      "higgsfield-showreel: Watch v0.4 (new cover, voiced, 2 min 16 s, vertical). Decide whether the two internal infographic tests (SR-02, SR-16) may be shown.",
+      ": ABP film: notes on the treatment v0.3, section 7 (you decided the closing line stays).",
+      ": sgit film 1: how long (7 or 9 beats), and whether horizontal or vertical comes first.",
+      ": locked-in-code: treatment v2, for your yes."
+    ],
+    "note": "Account C's films as Site__Agent__Studio pipeline.json lists them (updated 2026-11-30 23:00 UTC); c.productions keeps their detail there. SSC folk heritage is under account_a, where account A has a member."
   },
   "requests": [
     {

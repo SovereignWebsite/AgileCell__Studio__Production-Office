@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 01:28: Sealed secrets scoped by Dinis (01:24): films 1 and 2 answer only how our agents share secrets with PKI and QR codes; scope copied into decisions/.
 - 1 Dec 01:27: Sealed secrets: treatment v0.1 of both films with the content owner; read due 06:00, QR tile 08:00.
 - 1 Dec 01:22: B14 proposed (not decided): one watch-page approval route as the studio standard, filmed by Sealed secrets.
 - 1 Dec 01:22: Sealed secrets staffed: cell AgileCell__Video__Sealed-Secrets, lead cl-1.productions.sealed-secrets (session_018yvwtLsNP7sYSUDWyRnnFr).

@@ -18,3 +18,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 1 Dec 00:37: Dinis approves "Yours to keep" (Sovereign creation) v0.12, account A's first approved film.
 - 1 Dec 01:30: Dinis says go on a release workflow in the cell template: films are released as drafts from a signed tag after his approval, and he publishes them (decisions/2026-12-01__release-workflow.md).
 - 1 Dec 01:18: Dinis says yes to two films on account A from the vault-registry session's brief: 'Two copies, two pastes' (20 to 30 s) and the main film (about 90 s). The first production commissioned through the request template.
+- 1 Dec 01:24: Dinis scopes Sealed secrets films 1 and 2 to one question, how our agents share secrets with PKI and QR codes; browser approval, websites and the cell foundation wait for later films.

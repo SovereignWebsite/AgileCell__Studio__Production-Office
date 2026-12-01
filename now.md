@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 11:05: B16: three treatment candidates from the story editor, with the creative director; token usage can be had per session through the maestros if commissioned.
 - 1 Dec 11:02: B15 findings complete; rules A and B to Dinis via cl-1.conductor.studio.
 - 1 Dec 10:54: new brief from Dinis (via cl-1.conductor.studio): learn from 'Not one frame is an AI image' (B15) and propose follow-ups (B16). Findings note started.
 - 1 Dec 01:49: B14 proven: Dinis's first enrolment and signed approval (Yours to keep v0.12, iPad, 01:46:58). Waiting on his yes to the standard route.

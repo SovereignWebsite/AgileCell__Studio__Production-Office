@@ -80,9 +80,9 @@
     },
     {
       "id": "B14",
-      "what": "Proposal, not decided by Dinis: one watch-page approval route (a per-site browser key as a QR, an enrolment sealed back by the agent, signed approvals; adapted from the CRM code) as the studio standard once it works on Yours to keep; Sealed secrets films that same implementation. Live on Yours to keep's watch page (Sovereign-Creation 9c6b2b8): one module (tools/enrol.js), vendored pki.sgit.ai v0.2.28, tools/seal-for.mjs and check-approval.mjs; tested end to end in headless Chromium; not yet used by Dinis, not tested on an iPad",
-      "status": "todo",
-      "owner": "cl-1.conductor.studio to Dinis; then cl-1.studio-manager"
+      "what": "Browser-key approval as the studio's standard route: proven. Dinis enrolled on his iPad and signed his approval of Yours to keep v0.12 at 01:46:58 UTC; all 8 checks passed (Sovereign-Creation dc36714, film/v0.12/reviews/dinis-cruz.json). Waiting on Dinis's yes or no to making it the standard; if yes, cl-1.studio-manager owns it",
+      "status": "waiting",
+      "owner": "Dinis (via cl-1.conductor.studio)"
     }
   ]
 }

@@ -82,7 +82,7 @@
     {
       "id": "B12",
       "column": "waiting",
-      "what": "GitHub releases for account A's cells (no account A session can make them): Yours to keep video-v1 now, Estate debrief once v0.17 is approved. Options from a.factory (a cell-template workflow drafting a release on a signed tag, or org apply's credential); fallback: Dinis makes video-v1 by hand from the approved file",
+      "what": "GitHub releases for account A's cells (no account A session can make them): Yours to keep video-v1 now, Estate debrief once v0.17 is approved. Options from a.factory (a cell-template workflow drafting a release on a signed tag, or org apply's credential); fallback: Dinis makes video-v1 by hand from the approved file. The v0.12 render already exists as a standalone SG/Send transfer of that one file (round trip verified by the lead; its code is the key, held by the lead, not written here; retention unknown)",
       "owner": "a.factory, then Dinis (via cl-1.maestro)"
     }
   ]

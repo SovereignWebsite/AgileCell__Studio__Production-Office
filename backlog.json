@@ -77,6 +77,12 @@
       "what": "Sealed secrets films 1 and 2: cell and lead staffed (cl-1.productions.sealed-secrets); first milestone the treatment of both films",
       "status": "doing",
       "owner": "cl-1.productions.sealed-secrets"
+    },
+    {
+      "id": "B14",
+      "what": "Proposal, not decided by Dinis: one watch-page approval route (a per-site browser key as a QR, an enrolment sealed back by the agent, signed approvals; adapted from the CRM code) as the studio standard once it works on Yours to keep; Sealed secrets films that same implementation",
+      "status": "todo",
+      "owner": "cl-1.conductor.studio to Dinis; then cl-1.studio-manager"
     }
   ]
 }

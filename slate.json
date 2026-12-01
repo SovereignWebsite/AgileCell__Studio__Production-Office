@@ -87,7 +87,7 @@
       "requested_by": "Dinis Cruz (forwarded by cl-1.productions.sovereign-creation, 1 Dec)",
       "brief": "requests/2026-12-01__qr-pki-handover.md",
       "stage": "request",
-      "waits_on": "Dinis: yes or no, which account; the workflow's session to fill sections 4 to 6"
+      "waits_on": "the vault-registry session to write its own brief from requests/README.md; then Dinis: yes or no, which account"
     }
   ]
 }

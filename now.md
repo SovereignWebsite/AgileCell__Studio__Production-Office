@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 00:17: at Dinis's word (relayed): the workflow's own agent writes its brief. The QR handover request is now a placeholder; the template says the requester writes it and how to send it.
 - 1 Dec 00:05: at Dinis's ask (forwarded): requests/README.md, a request-a-production template for workflow films, and a first draft request, the sealed QR handover (requests/2026-12-01__qr-pki-handover.md).
 - 30 Nov 06:49: Estate debrief v0.8 ready for Dinis (final check passed 06:47).
 - 30 Nov 04:55: slate: Estate debrief v0.8 (final data) is the candidate for Dinis; confirmed at 06:47.

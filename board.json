@@ -111,9 +111,9 @@
     },
     {
       "id": "B17",
-      "column": "review",
-      "what": "Padel plays v0.1 (4:20, both cuts, talks whole) in review; for Dinis: Instagram A, B or C, and whether the cell's keeper may change its root state files",
-      "owner": "reviewers; Dinis via cl-1.conductor.studio"
+      "column": "waiting",
+      "what": "Padel plays v0.5 ready for Dinis (digest a0bbc29f...): approve, and choose Instagram A, B or C",
+      "owner": "Dinis (via cl-1.conductor.studio)"
     }
   ]
 }

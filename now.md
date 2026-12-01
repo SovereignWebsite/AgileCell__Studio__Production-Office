@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 16:26: Padel plays v0.5 to Dinis via cl-1.conductor.studio, with the posting choice.
 - 1 Dec 15:49: Padel plays v0.1 built and in review; Instagram choice and the cell's root-file policy to Dinis.
 - 1 Dec 15:32: Padel plays staffed: cell AgileCell__Video__Padel-Plays, lead cl-1.productions.padel-plays (session_018yvwtMXzLeedHsinbCYEZU).
 - 1 Dec 15:29: new production: Padel plays (B17); staffing asked of cl-1.maestro.

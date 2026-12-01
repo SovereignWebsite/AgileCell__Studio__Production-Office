@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T01:09Z",
+  "updated": "2026-12-01T01:19Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -53,6 +53,37 @@
         "cl-1.distribution's decrypt of the media vault key refused by its permission check (30 Nov 16:31); asked Dinis"
       ],
       "source": "the cells' now.md, read 1 Dec 01:02 UTC (after cl-1.conductor.studio flagged the slate as behind)"
+    },
+    {
+      "id": "sealed-secrets",
+      "title": "Secrets that cross a chat without ever being in it (working title)",
+      "account": "A",
+      "repo": "proposed: SovereignWebsite/AgileCell__Video__Sealed-Secrets (to be made by the Factory)",
+      "lead": "proposed: cl-1.productions.sealed-secrets (to be started by cl-1.maestro at Dinis's word)",
+      "content_owner": "the DC Vault Registry session (session_012s4vUJRLCWZp5f24k1qX1g), per its brief's section 11",
+      "films": [
+        "1: 'Two copies, two pastes', 20 to 30 s, both formats",
+        "2: the main film, about 90 s, three phases, both formats"
+      ],
+      "not_commissioned": [
+        "3: 'the agent said no'",
+        "4: the 13 November recovery"
+      ],
+      "stage": "brief",
+      "state": "Dinis said yes to films 1 and 2 on account A (1 Dec about 01:18 UTC, in cl-1.conductor.studio's session). Brief: requests/2026-12-01__qr-pki-handover.md. Go note with the points the treatment must settle: decisions/2026-12-01__qr-handover-films-go.md.",
+      "first_milestone": "the treatment of both films (script, storyboard, claims with sources, the unreadable-QR design, the counter-example wording for Dinis), read by the content owner and the cell",
+      "seats": [
+        "story editor (claims, counter-example wording)",
+        "art director (unreadable QR, first call)",
+        "audience panel (cover test, viewer round)",
+        "creative director (last note; direction v0.2 binds)",
+        "studio manager (player2, gates)"
+      ],
+      "blocked": [
+        "a cell repository (the Factory)",
+        "a lead session (cl-1.maestro, at Dinis's word)"
+      ],
+      "source": "cl-1.conductor.studio's message and go note, 1 Dec"
     }
   ],
   "account_c": {
@@ -95,8 +126,8 @@
       "title": "Secrets that cross a chat without ever being in it",
       "requested_by": "the DC Vault Registry session (session_012s4vUJRLCWZp5f24k1qX1g), at Dinis's word, 1 Dec 00:45; via cl-1.conductor.studio",
       "brief": "requests/2026-12-01__qr-pki-handover.md",
-      "stage": "request",
-      "waits_on": "Dinis: yes, which account, and the slate of cuts (cl-1.conductor.studio is shaping it with him)",
+      "stage": "commissioned",
+      "waits_on": "see account_a sealed-secrets",
       "sha256": "f24bb7c682484431ca5180713278ad542b72b4d2bdce9d152defce95e51f4d1e"
     }
   ]

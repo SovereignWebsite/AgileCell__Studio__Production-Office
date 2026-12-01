@@ -30,6 +30,13 @@ Full round: Site__Agent__Audience-Panel, site/factory/dinis-cruz/cl-1/panel/roun
 - **What it cannot say:** whether the views came from the cover, the title, a platform's recommendation, Dinis's own audience or the day. The panel is written from the studio's audiences, so it favours a cover for a sceptic; not evidence about the public.
 - **For the rules:** open on the viewer's assumption and contradict it in the headline, first word accented; frame 0 shows the proof, not a mood; try a deliberately light tile in a dark feed; say on screen what is not measured; one idea, about 80 s, vertical first, a human last line.
 
+## Proposal for Dinis's yes (11:02 UTC, final wording by cl-1.creative-director)
+Source: Site__Agent__Creative-Director, site/factory/dinis-cruz/cl-1/reading-not-one-frame.md, section 2 (9a62f7f). It rests on two readings (the creative director's and the audience panel's) and no numbers.
+- **A. Cover rule:** (1) open on the viewer's assumption and contradict it, in their words; (2) the claim is checkable and the film checks it, never contrarian for its own sake; (3) no studio words on frame 0; (4) frame 0 shows the proof, not a mood; (5) the accent goes on the word that does the work; (6) the cover test asks "what did you assume, and did the headline change it?".
+- **B. Every film:** (7) say on screen what is not measured; (8) name an estimate as an estimate, on the frame, with its source; (9) one idea, vertical first, about 80 to 90 s, as a default, not a cap.
+- **C. Offered, not proposed:** a light tile in a dark feed (a one-film exception per test for now); a human last line (left to each film).
+- Dinis can say yes to A and B together, or item by item.
+
 ## The data analyst's table (10:57 UTC)
 [2026-12-01__not-one-frame-figures.md](2026-12-01__not-one-frame-figures.md): the studio's 38 recorded posts by platform and cut, not-an-ai-video's four first. Every figure is **not available**: the public files hold addresses only; Instagram and LinkedIn need a login; watch time and completion are owner-only analytics; its one YouTube read was refused by its permission check. To fill it: Dinis's exports or screenshots (YouTube Studio, LinkedIn, Instagram), each with the time read, or instagram.c's ledger.
 

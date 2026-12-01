@@ -87,9 +87,9 @@
     },
     {
       "id": "B13",
-      "column": "waiting",
-      "what": "Sealed secrets films 1 and 2: cell repository from the Factory and a lead session from cl-1.maestro; first milestone the treatment",
-      "owner": "cl-1.maestro, a.factory"
+      "column": "doing",
+      "what": "Sealed secrets films 1 and 2: cell and lead staffed (cl-1.productions.sealed-secrets); first milestone the treatment of both films",
+      "owner": "cl-1.productions.sealed-secrets"
     }
   ]
 }

@@ -1,27 +1,26 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T00:05Z",
+  "updated": "2026-12-01T01:02Z",
   "source_pipeline_updated": "2026-11-29 21:40 UTC",
   "account_a": [
     {
       "id": "sovereign-creation",
-      "title": "Sovereign creation",
+      "title": "Yours to keep (Sovereign creation)",
       "working_title": "One repository is enough",
       "account": "A",
       "repo": "SovereignWebsite/AgileCell__Video__Sovereign-Creation",
       "lead": "cl-1.productions.sovereign-creation",
       "lead_session": "session_018yvwtMeUGSGdtyvDtLfot2",
       "requester": "Mondweep Chakravorty (agreed to be named)",
-      "stage": "building",
-      "state": "v0.1 built (1284bce, silent); v0.2 in build with the critic's word fixes and the design round. Creative direction v0.2 binds it (navy, mint, amber).",
+      "stage": "signed",
+      "state": "Dinis approved v0.12 on 1 Dec 00:37 UTC (\"So I'm happy with v 0.12. You can release that one.\"). Left: release video-v1 with the vault render (the cell's session cannot make releases) and the approval as a signed review record through the site, at Dinis's request. Voice: Dinis, 30 Nov 23:29, \"voice is good\".",
       "blocked": [
-        "B7 voice: needs MISTRAL_API_KEY in the lead's session"
+        "release video-v1: needs a session allowed to make GitHub releases"
       ],
-      "source": "the cell's now.md, 29 Nov",
+      "source": "the cells' now.md, read 1 Dec 01:02 UTC (after cl-1.conductor.studio flagged the slate as behind)",
       "unblocked": [
         "B13 vault: cl-1.maestro's sealing steps"
-      ],
-      "next": "Move to player2.js (the studio manager's reading: it fixes both player points); one phone-size render for the label against the caption box."
+      ]
     },
     {
       "id": "ssc-folk-heritage",
@@ -33,9 +32,9 @@
       "account_a_member": "cl-1.productions.ssc",
       "requester": "Mondweep Chakravorty (agreed to be named), for the Seven Sisters Conservatoire",
       "stage": "review",
-      "state": "Film 1 v0.4 and film 2 (making-of) v0.2 on the site, waiting for Dinis; v0.5 with the OpenRouter voice plays live at /video/#live, needs a render in both formats and a check by ear.",
+      "state": "The requester approved film 1 v0.5 and film 2 v0.2 (30 Nov 09:45, ssc.conductor). Next for the film lead: a GitHub Release per film (B16). Dinis's word still open; film 1 runs 95 s, over the 90 s target.",
       "blocked": [],
-      "source": "the cell's now.md, 29 Nov"
+      "source": "the cells' now.md, read 1 Dec 01:02 UTC (after cl-1.conductor.studio flagged the slate as behind)"
     },
     {
       "id": "estate-debrief",
@@ -48,9 +47,12 @@
       "for": "Dinis only: a film and visual debrief of every active account, session, cell, agent, schedule, repository and activity, from public GitHub data",
       "due": "2026-11-30 07:00 UK",
       "stage": "review",
-      "state": "Ready for Dinis: v0.8 at https://estate-debrief.video.cells.sovereignweb.site/video/ and /debrief/ (4:50; a card per ask with context and options). The lead's 06:47 UTC final check passed live at 390 px and 1280 px. Waiting for Dinis to watch.",
-      "blocked": [],
-      "source": "the lead's message and the cell's cell.json and now.md, 30 Nov"
+      "state": "v0.17 live (3:13, both cuts), critic PASS 30 Nov 16:01; media in the cell's sgit vault; held by cl-1.distribution, nothing posted until Dinis approves v0.17. Open with Dinis: ask 3's line 'a film for' an organisation.",
+      "blocked": [
+        "GitHub refuses release creation for the cell's session (403)",
+        "cl-1.distribution's decrypt of the media vault key refused by its permission check (30 Nov 16:31); asked Dinis"
+      ],
+      "source": "the cells' now.md, read 1 Dec 01:02 UTC (after cl-1.conductor.studio flagged the slate as behind)"
     }
   ],
   "account_c": {

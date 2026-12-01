@@ -16,3 +16,4 @@ The Production Office's story: decisions, seats and the slate, with dates and wh
 - 1 Dec 00:05: Dinis asks for a brief any session can fill in to request a workflow film; the office adds requests/README.md and a first request, the sealed, expiring QR handover between sessions.
 - 1 Dec 01:00: Dinis Cruz names a studio conductor, cl-1.conductor.studio, as the studio's point of contact for new conversations and briefs; the head of production runs production.
 - 1 Dec 00:37: Dinis approves "Yours to keep" (Sovereign creation) v0.12, account A's first approved film.
+- 1 Dec 01:30: Dinis says go on a release workflow in the cell template: films are released as drafts from a signed tag after his approval, and he publishes them (decisions/2026-12-01__release-workflow.md).

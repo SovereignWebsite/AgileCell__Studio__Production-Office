@@ -68,9 +68,9 @@
     },
     {
       "id": "B12",
-      "what": "GitHub releases for account A's cells (no account A session can make them): Yours to keep video-v1 now, Estate debrief once v0.17 is approved. Options from a.factory (a cell-template workflow drafting a release on a signed tag, or org apply's credential); fallback: Dinis makes video-v1 by hand from the approved file. The v0.12 render already exists as a standalone SG/Send transfer of that one file (round trip verified by the lead; its code is the key, held by the lead, not written here; retention unknown)",
-      "status": "waiting",
-      "owner": "a.factory, then Dinis (via cl-1.maestro)"
+      "what": "GitHub releases for account A's cells: Dinis said go (1 Dec about 01:30) on a.factory's release.yml in the cell template (signed tag video-v<N> after Dinis approves that exact version, then a draft release that Dinis publishes); decisions/2026-12-01__release-workflow.md. Until it lands: Yours to keep video-v1 by Dinis by hand",
+      "status": "doing",
+      "owner": "a.factory; Dinis merges"
     }
   ]
 }

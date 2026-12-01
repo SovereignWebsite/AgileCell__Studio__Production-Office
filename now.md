@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 01:09: the QR handover brief, written by the vault-registry session itself, committed unchanged over the placeholder (sha256 f24bb7c6...); scanned before publishing: only public fingerprints. Status: request.
 - 1 Dec 01:08: decision recorded: the release workflow (Dinis, about 01:30). Film leads told the tag rule.
 - 1 Dec 01:04: B12: GitHub releases for account A's cells; cl-1.maestro asked a.factory for options; fallback Dinis by hand.
 - 1 Dec 01:03: account C's part of the slate refreshed from pipeline.json (2026-11-30 23:00 UTC): ten films posted, higgsfield-showreel in review.

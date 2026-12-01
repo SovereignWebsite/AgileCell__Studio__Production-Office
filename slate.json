@@ -1,6 +1,6 @@
 {
   "about": "The studio's slate, from Site__Agent__Studio site/productions/pipeline.json (kept by c.productions) plus account A's films. Kept by the head of production.",
-  "updated": "2026-12-01T01:03Z",
+  "updated": "2026-12-01T01:09Z",
   "source_pipeline_updated": "2026-11-30 23:00 UTC",
   "account_a": [
     {
@@ -92,11 +92,12 @@
   "requests": [
     {
       "id": "qr-pki-handover",
-      "title": "Sending secrets between sessions as a sealed, expiring QR",
-      "requested_by": "Dinis Cruz (forwarded by cl-1.productions.sovereign-creation, 1 Dec)",
+      "title": "Secrets that cross a chat without ever being in it",
+      "requested_by": "the DC Vault Registry session (session_012s4vUJRLCWZp5f24k1qX1g), at Dinis's word, 1 Dec 00:45; via cl-1.conductor.studio",
       "brief": "requests/2026-12-01__qr-pki-handover.md",
       "stage": "request",
-      "waits_on": "the vault-registry session to write its own brief from requests/README.md; then Dinis: yes or no, which account"
+      "waits_on": "Dinis: yes, which account, and the slate of cuts (cl-1.conductor.studio is shaping it with him)",
+      "sha256": "f24bb7c682484431ca5180713278ad542b72b4d2bdce9d152defce95e51f4d1e"
     }
   ]
 }

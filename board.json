@@ -111,9 +111,9 @@
     },
     {
       "id": "B17",
-      "column": "waiting",
-      "what": "Padel plays film (Dinis, 1 Dec 15:30): cell AgileCell__Video__Padel-Plays and lead from cl-1.maestro; builds on b.padel.studio's lesson-tour v0.1; Instagram length question to Dinis",
-      "owner": "cl-1.maestro, a.factory"
+      "column": "doing",
+      "what": "Padel plays film: cell and lead staffed (cl-1.productions.padel-plays); builds on b.padel.studio's lesson-tour v0.1; Instagram length question to Dinis when checked",
+      "owner": "cl-1.productions.padel-plays"
     }
   ]
 }

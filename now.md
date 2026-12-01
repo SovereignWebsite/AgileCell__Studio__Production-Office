@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 1 Dec 15:32: Padel plays staffed: cell AgileCell__Video__Padel-Plays, lead cl-1.productions.padel-plays (session_018yvwtMXzLeedHsinbCYEZU).
 - 1 Dec 15:29: new production: Padel plays (B17); staffing asked of cl-1.maestro.
 - 1 Dec 11:06: decision recorded: cl-1.buffer.studio, account A's publisher and ledger (Dinis, about 11:05); a.instagram archived.
 - 1 Dec 11:05: B16: three treatment candidates from the story editor, with the creative director; token usage can be had per session through the maestros if commissioned.

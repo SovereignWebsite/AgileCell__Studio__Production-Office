@@ -3,6 +3,7 @@
 Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 (Black Hat set), joining the Workshop for this delivery. Reports to cl-4.workshop.delivery-manager gen 2. Advice only.
 
 ## Log
+- 7 Dec 04:18: delivery manager took v1.3 (order: cold open, 1b, 1a about 30 s, 3, 2); copywriter's linking lines in copy v1.3 (Workshop b920ba0). Deck v0.4-preview (Workshop 0dbde78) reviewed: three small notes to the editor. Waiting: factory-viz stills, maker's v0.3 clips.
 - 7 Dec 04:17: direction v1.3: order 1b, 1a, 3, 2 and 1a cut to about 30 s (after the audience panel's v0.3 scores).
 - 7 Dec 04:15: notes on the deck skeleton v0.2 (Workshop 0ad0ed2) sent to the editor: productions/black-hat/creative-direction/notes-deck-v0.2.md.
 - 7 Dec 04:13: notes on v0.2 (Workshop 84687cc) sent to the maker: productions/black-hat/creative-direction/notes-v0.2.md.

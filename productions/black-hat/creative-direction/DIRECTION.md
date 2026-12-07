@@ -45,7 +45,7 @@ Calm, exact, a little cold. Air-traffic control, not sci-fi. The drama is that i
 
 - **The factory being built** is the spine of clip 1a and the deck's opening: a time-lapse from the first commit to tonight, buildings rising as seats appear, districts as cells are founded. If time is short, 15 seconds of it as the deck's cold open is worth more than any other single addition.
 - **Agents flying around** is the connective tissue: the same city with live arcs runs under 1b, under the incident scene in 3, and as the backdrop of each deck section divider and discussion slide (dimmed to 25%). One asset, reused everywhere: that is what makes the set feel like one thing.
-- **The making of this deck** is the final reveal: the last slide before questions shows this very team (creative director, maker, designer, storyteller, audio, critic, delivery manager) as lights in the city, with the hand-overs that made the deck tonight. "This presentation was made by the agents you just saw." That line earns the room's attention for the Q&A. It needs only our own F-0021 messages and commits, all signed.
+- **The making of this deck** is the final reveal: the last slide before questions shows the F-0021 seats as lights, with the signed hand-overs that made the deck tonight, under the storyteller's line A (see v1.2 above). It needs only our own F-0021 commits, all signed.
 
 ## What makes it spectacular for Black Hat
 

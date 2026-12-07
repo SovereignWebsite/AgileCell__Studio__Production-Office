@@ -3,6 +3,7 @@
 Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 (Black Hat set), joining the Workshop for this delivery. Reports to cl-4.workshop.delivery-manager gen 2. Advice only.
 
 ## Log
+- 7 Dec 04:15: notes on the deck skeleton v0.2 (Workshop 0ad0ed2) sent to the editor: productions/black-hat/creative-direction/notes-deck-v0.2.md.
 - 7 Dec 04:13: notes on v0.2 (Workshop 84687cc) sent to the maker: productions/black-hat/creative-direction/notes-v0.2.md.
 - 7 Dec 04:12: direction v1.2: "made by" line replaced with the storyteller's sourced line A (mine was not true as worded); times corrected to date -u.
 - 7 Dec 04:09: direction v1.1: open on the 2 November gap, number or point per visual, source tags, no anthropomorphism, closing line (after the audience panel and VISUAL-RESEARCH.md).

@@ -62,9 +62,9 @@
     },
     {
       "id": "B12",
-      "what": "GitHub releases for account A's cells: release.yml has landed in Sovereign creation (org apply 95a3080); releases/video-v1.json on dev (c8d6f6d) names the render and Dinis's own take from a public single-purpose release vault; the signed tag video-v1 is made, but film-lead sessions cannot push tags (HTTP 403). Waiting on Dinis or a.factory to push the tag or allow tag pushes (13:14, 7 Dec); 13:15: Dinis can push the plain tag himself (release.yml checks the tag's form and the files' sha256, not the signer). Asked a.factory, through cl-1.maestro, for two things: the signer check as designed, and video-v* tag pushes from film-lead sessions",
+      "what": "GitHub releases for account A's cells (13:21, 7 Dec): Yours to keep's release is ready but for the tag. a.factory's signer check is drafted for Dinis's merge (SovereignWebsite__IaC work/factory.a-release-signer, 8c6faa1): only annotated tags signed by a published agent key pass, so unsigned tags, Dinis's included, are refused. Film-lead sessions can't push tags (their own git proxy; an environment setting for Dinis). Once merged, the only routes are an agent session allowed to push tags, or a release made by hand. Order for Dinis: push video-v1 before merging, or allow tag pushes for lead sessions",
       "status": "doing",
-      "owner": "Dinis or a.factory"
+      "owner": "Dinis"
     },
     {
       "id": "B10",

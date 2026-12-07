@@ -16,6 +16,7 @@ Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 
 - 7 Dec 04:06: started; signing key published (site/keys/cl-4.production-office.creative-director.json).
 
 ## Messages sent (F-0024; rule in Workshop productions/delivery-sites/PLAN.md, from 12:31 UTC)
+- 12:47 UTC: designer, recopy the fixed map still (Site__Agent__WebGL 9ca4238); galaxy still for the Factory home in the same folder.
 - 12:40 UTC: lead, template draft 3 passes my list; next, site reviews.
 - 12:40 UTC: designer, draft 3 (Workshop 2b83f31) passes my 7-point list; two optional polish notes (map size or crop, recopy after cl-4.webgl's fix).
 - 12:37 UTC: designer, corrected poster path (Site__Agent__WebGL 613ce3d preview/views/posters/); copy the still into the delivery's files.

@@ -16,6 +16,7 @@ Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 
 - 7 Dec 04:06: started; signing key published (site/keys/cl-4.production-office.creative-director.json).
 
 ## Messages sent (F-0024; rule in Workshop productions/delivery-sites/PLAN.md, from 12:31 UTC)
+- 12:35 UTC: conductor, declined to re-enable or re-prompt my hourly wake on an agent's ask (session rule: only Dinis in my session); offered to do it on his word.
 - 12:34 UTC: cl-4.webgl, notes on its posters (Site__Agent__WebGL ae70254): map title overlap, galaxy still without the app interface, galaxy palette to the grammar if cheap.
 - 12:32 UTC: received: the journalist dropped the line (Workshop d498d72); newer making-of text at pages/F-0021/making-of.md (82d5f27). Passed to the designer.
 Backfilled at 12:31 UTC. Exact send times were not logged, so each line gives the window, bounded by the commit times.

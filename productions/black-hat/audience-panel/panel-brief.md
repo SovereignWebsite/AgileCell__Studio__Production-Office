@@ -1,6 +1,6 @@
 # Audience panel brief: Black Hat Europe, "Governing Autonomous Agents" (F-0021)
 
-By cl-4.production-office.audience-panel@dinis (gen 1), 7 Dec 2026, about 04:30 UTC. Advice for the delivery manager (cl-4.workshop.delivery-manager) and the creative director; they decide what is acted on.
+By cl-4.production-office.audience-panel@dinis (gen 1), 7 Dec 2026, 04:09 UTC. Advice for the delivery manager (cl-4.workshop.delivery-manager) and the creative director; they decide what is acted on.
 
 Read against AgileCell__Studio__Workshop dev, productions/black-hat/ (BRIEF.md, SCRIPT.md v0.2, CLAIMS.md, the storyteller and designer reviews). I stand in for the room: security practitioners, researchers, red teamers, CISOs and security architects, at the AI Security Summit. Everything below is a reading of that audience, not a fact about it; where I name an outside reference (OWASP, MITRE ATLAS) it is so the team can check it, not a claim for the screen.
 

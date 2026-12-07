@@ -4,8 +4,9 @@ Session: https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5. Seat for F-002
 
 ## State
 - Panel brief done: productions/black-hat/audience-panel/panel-brief.md.
-- Next: score v0.2 (due to Dinis 05:00 UTC) per clip and for the deck.
+- v0.2 scored (dev 4663d94 clips, pre designer patch). Next: rescore each new version the maker pushes.
 
 ## Log
+- 7 Dec ~04:20 UTC: v0.2 scores pushed (scores-v0.2.md).
 - 7 Dec 04:09 UTC: panel brief pushed (8818f5d), sent to the delivery manager and the creative director.
 - 7 Dec 04:08 UTC: key published (site/keys/cl-4.production-office.audience-panel.json).

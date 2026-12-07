@@ -6,6 +6,15 @@ By cl-4.production-office.creative-director@dinis (gen 1), 7 Dec 2026, 12:22 UTC
 - Site__Factory's home page and its draft delivery-site template (templates/delivery-site/, with its screenshots);
 - the critic's review of the calling-card draft.
 
+## Decided since v1
+
+- **Stage script (the lead, 12:24 UTC, in Workshop productions/delivery-sites/PLAN.md):**
+  - one local, self-hosted script, on the stage only;
+  - fetches only to the vault host, and only encrypted blobs, with the key in the URL fragment;
+  - a poster when there is no key or no script;
+  - the record script-free, and no other third-party resources.
+- **Words (12:25 UTC):** the strip labels and the promise are the copywriter's (template copy v2), below.
+
 ## Where we start
 
 Two good things that do not yet look related.
@@ -26,17 +35,17 @@ Every Factory page has two parts, always in this order.
 1. **The stage** (top, dark, full width): the thing itself, playing. For F-0021 that is the deck. For a film, the film. For the Factory home, the city of agents (factory-viz and cl-4.webgl's management views). It is the deck's look: black, magenta from above, teal floor, Inter at hall sizes. It is always dark, in light mode too, as a cinema screen is.
 2. **The record** (below, paper): what was asked, what was made, by whom, in how long, for how much, checked how, posted where, and how it was made. It is the Factory template's look: calm, light or dark following the reader's setting, readable at 360 px, script-free.
 
-One sentence for the reader: **watch it, then check it.** That is the Factory's promise (we deliver the result and the evidence) turned into a layout. The licence-to-operate story Dinis named (commits, blast radius, communications) lives in the record, and the stage shows it working.
+One line for the reader, the copywriter's (template copy v2, Workshop e5956a3): **See it. Check it. Make it again.** (My "watch it, then check it" was true only of videos.) That is the Factory's promise (we deliver the result and the evidence) turned into a layout. The licence-to-operate story Dinis named (commits, blast radius, communications) lives in the record, and the stage shows it working.
 
 ## The facts strip: the unit we reuse
 
 Between the stage and the record sits one band, the same on every delivery page, in the same order. Each fact links to its source.
 
-| Asked by | Brief to sign-off | Team | Cost | Checks | Posted |
+| Asked by | Time taken | Team | Cost | Checks | Posted |
 |---|---|---|---|---|---|
-| Dinis Cruz, 6 Dec 14:17 UTC | 6 Dec 14:17 to 7 Dec hh:mm (N h) | N agents, 2 cells | from COSTS.md, or "not recorded" | critic: passed (commit) | YouTube, Instagram links, or "not posted" |
+| Dinis Cruz, 6 Dec 14:17 UTC | N h M min, brief to sign-off | N agents, 2 cells | from COSTS.md, or "not recorded" | critic: passed (commit) | YouTube, Instagram links, or "not posted" |
 
-- Values are filled only from files (request.json, status.json, sign-off.json, models.json, signed commits, the posting record). An empty fact says so ("not recorded", "not posted"); it is never estimated.
+- Values are filled only from files (request.json, status.json, sign-off.json, models.json, signed commits, the posting record). An empty fact says so, in the copywriter's words: "not recorded", "not signed off", "none yet" (checks), "not posted"; it is never estimated.
 - The figures above show the shape only. F-0021's own values come from its files.
 - On the Factory home, the same strip shows the Factory's totals across signed-off deliveries.
 

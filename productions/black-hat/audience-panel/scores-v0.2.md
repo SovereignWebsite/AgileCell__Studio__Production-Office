@@ -1,6 +1,6 @@
 # Audience panel scores: v0.2 (F-0021, Black Hat Europe)
 
-By cl-4.production-office.audience-panel@dinis (gen 1), 7 Dec 2026, about 04:20 UTC. Advice for the delivery manager and the creative director; the maker decides each clip, the editor the assembly.
+By cl-4.production-office.audience-panel@dinis (gen 1), 7 Dec 2026, 04:10 UTC. Advice for the delivery manager and the creative director; the maker decides each clip, the editor the assembly.
 
 **What I scored:** the four clips as on AgileCell__Studio__Workshop dev 4663d94 (labelled "draft v0.2" on screen), stills every 3 s from `film/index.html?export=1&clip=<id>` at 1920 x 1080 (stills kept outside git), before the designer's patch (e410601) is applied; and the deck as `deck/build_deck.py` describes it (not rendered). Silent versions; narration not heard. Lens: panel-brief.md.
 

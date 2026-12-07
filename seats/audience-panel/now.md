@@ -7,6 +7,6 @@ Session: https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5. Seat for F-002
 - v0.2 scored (dev 4663d94 clips, pre designer patch). Next: rescore each new version the maker pushes.
 
 ## Log
-- 7 Dec ~04:20 UTC: v0.2 scores pushed (scores-v0.2.md).
+- 7 Dec 04:10 UTC: v0.2 scores pushed (scores-v0.2.md).
 - 7 Dec 04:09 UTC: panel brief pushed (8818f5d), sent to the delivery manager and the creative director.
 - 7 Dec 04:08 UTC: key published (site/keys/cl-4.production-office.audience-panel.json).

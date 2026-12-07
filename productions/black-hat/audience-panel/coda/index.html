@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>How this deck was made</title>
+<style>html,body{margin:0;background:#05070f}canvas{display:block;width:100vw;height:56.25vw}</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="data.js"></script>
+<script>
+// Deterministic: seek(t) draws any frame from t alone. Data: data.js (git log of two repositories).
+const W=1920,H=1080,DUR=56,cv=document.getElementById('c'),g=cv.getContext('2d');
+const C={bg:'#05070f',ink:'#e9eef6',mute:'#8b96ad',mag:'#ff3fb4',mint:'#3fe0b0',amber:'#ffb547',blue:'#6aa8ff',violet:'#b48cff'};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ease=x=>{x=clamp(x);return x*x*(3-2*x)}, win=(t,a,b,f=.6)=>ease((t-a)/f)*ease((b-t)/f), lerp=(a,b,k)=>a+(b-a)*k;
+function rnd(i){let x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
+const CM=window.COMMITS, T0=Date.parse(CM[0].t), T1=Date.parse(CM[CM.length-1].t);
+// agents: role labels
+const LBL={'workshop.blackhat':'maker','workshop.editor':'editor','workshop.designer':'designer','workshop.storyteller':'storyteller','workshop.copywriter':'copywriter','workshop.journalist':'journalist','workshop.researcher':'researcher','workshop.factory-viz':'factory visualiser','workshop.delivery-manager':'delivery manager','workshop.elevenlabs':'voice (ElevenLabs)','workshop.suno':'music (Suno)','workshop.higgsfield':'images (Higgsfield)','production-office.creative-director':'creative director','production-office.audience-panel':'audience panel'};
+const order=['production-office.creative-director','production-office.audience-panel','workshop.delivery-manager','workshop.storyteller','workshop.copywriter','workshop.researcher','workshop.factory-viz','workshop.blackhat','workshop.designer','workshop.elevenlabs','workshop.suno','workshop.higgsfield','workshop.journalist','workshop.editor'];
+const AG=order.filter(a=>CM.some(c=>c.a===a)).map((a,i,arr)=>{const k=i/(arr.length-1);const ang=lerp(-Math.PI*0.92,-Math.PI*0.08,k);return{id:a,label:LBL[a]||a,po:a.startsWith('production'),x:W/2+Math.cos(ang)*740,y:740+Math.sin(ang)*470}});
+const AI=Object.fromEntries(AG.map((a,i)=>[a.id,i]));
+// stations: what each commit touched
+const ST=[['story','script & claims',C.violet],['copy','words on screen',C.blue],['clips','clips',C.mag],['sound','voice & music',C.amber],['data','real data',C.mint],['reviews','reviews',C.ink],['keys','keys',C.mute],['deck','the deck',C.mint]];
+const SX=ST.map((s,i)=>({id:s[0],label:s[1],col:s[2],x:W/2+(i-3.5)*170,y:820}));
+const SI=Object.fromEntries(SX.map((s,i)=>[s.id,i]));
+// timeline mapping
+const A0=5, A1=30; const tOf=c=>lerp(A0,A1-2,(Date.parse(c.t)-T0)/(T1-T0));
+const fmt=ms=>{const d=new Date(ms);return String(d.getUTCHours()).padStart(2,'0')+':'+String(d.getUTCMinutes()).padStart(2,'0')+' UTC'};
+function text(s,x,y,o={}){g.save();g.globalAlpha=o.alpha??1;g.fillStyle=o.color||C.ink;g.font=`${o.weight||600} ${o.size||32}px ${o.face==='m'?'ui-monospace,Menlo,monospace':'Inter,system-ui,sans-serif'}`;g.textAlign=o.align||'left';g.textBaseline=o.base||'alphabetic';g.fillText(s,x,y);g.restore()}
+function glow(x,y,r,col,a){g.save();g.globalCompositeOperation='lighter';const gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,col);gr.addColorStop(1,'rgba(0,0,0,0)');g.globalAlpha=a;g.fillStyle=gr;g.beginPath();g.arc(x,y,r,0,7);g.fill();g.restore()}
+function bg(t){g.fillStyle=C.bg;g.fillRect(0,0,W,H);for(let i=0;i<260;i++){const x=rnd(i)*W,y=rnd(i+999)*H,a=.15+.25*rnd(i+5)*(0.6+0.4*Math.sin(t*1.3+i));g.fillStyle=`rgba(180,200,255,${a})`;g.fillRect(x,y,1.6,1.6)}glow(W/2,H*0.62,900,'rgba(120,40,140,0.35)',1)}
+function chrome(t){text('GOVERNING AUTONOMOUS AGENTS · HOW THIS DECK WAS MADE',48,48,{size:18,face:'m',color:C.mute,weight:500});text('draft v0.1 · audience panel',W-48,48,{size:18,face:'m',color:C.mute,align:'right',weight:500});g.fillStyle=C.mag;g.fillRect(48,H-40,(W-96)*clamp(t/DUR),3)}
+function bez(a,b,k,lift){const mx=(a.x+b.x)/2,my=Math.min(a.y,b.y)-lift;const u=1-k;return{x:u*u*a.x+2*u*k*mx+k*k*b.x,y:u*u*a.y+2*u*k*my+k*k*b.y}}
+// deck geometry
+const SL=[['cold open','2 November: it pushed',C.amber],['title','',C.ink],['questions','',C.ink],['1a','what we do now',C.mag],['1b','how we govern',C.mag],['3','incidents',C.mag],['2','superpower',C.mag],['coda','how this was made',C.mint],['close','a rule kept by the agent is not a control',C.amber]];
+function slidePos(i,k){const cols=3,col=i%cols,row=Math.floor(i/cols);const fx=W/2+(col-1)*330,fy=330+row*190;return{x:fx,y:fy}}
+const CHANGES=[
+ ['designer','count-ups showed false numbers on paused frames','fixed: every frame shows the true number','84687cc'],
+ ['journalist','"stopped by one file": the primary source says the 9 November stop was a message','corrected on screen','a2142c5'],
+ ['creative director · storyteller','the census opened the set','now opens on the 2 November push to main','dcc14a2'],
+ ['audience panel','claims a Black Hat room would check','listed, with primary sources asked for','9752109']];
+function seek(t){
+ bg(t);
+ // 0-5 title
+ const ta=win(t,0.2,5.2,.8);
+ if(ta>0){text('How this deck was made',W/2,470,{size:84,weight:800,align:'center',alpha:ta});text('One night. Two cells. Every agent with its own key.',W/2,550,{size:34,weight:500,align:'center',color:C.mute,alpha:ta});text(`${CM.length} commits, ${fmt(T0)} to ${fmt(T1)}, 7 December 2026`,W/2,610,{size:24,face:'m',weight:500,align:'center',color:C.mint,alpha:ta})}
+ // 4-33 network
+ const na=win(t,4,33.5,1);
+ if(na>0){
+  g.save();g.globalAlpha=na;
+  // cells label
+  text('Production Office',AG[0].x,AG[0].y+44,{size:20,face:'m',color:C.mint,weight:600});
+  text('Workshop',AG[AG.length-1].x,AG[AG.length-1].y+44,{size:20,face:'m',color:C.mag,weight:600,align:'right'});
+  // stations
+  const cnt=SX.map(()=>0), acnt=AG.map(()=>0); let n=0,last=null;
+  for(const c of CM){const tc=tOf(c);if(tc<=t){n++;acnt[AI[c.a]]++;for(const s of c.s)cnt[SI[s]]++;last=c}}
+  SX.forEach((s,i)=>{const r=22+Math.sqrt(cnt[i])*9;glow(s.x,s.y,r*2.6,s.col,.35);g.strokeStyle=s.col;g.lineWidth=2.5;g.beginPath();g.arc(s.x,s.y,r,0,7);g.stroke();text(s.label,s.x,s.y+r+34,{size:20,align:'center',color:s.col,weight:600});text(String(cnt[i]),s.x,s.y+8,{size:22,face:'m',align:'center',weight:700})});
+  // flights
+  CM.forEach((c,ci)=>{const tc=tOf(c),a=AG[AI[c.a]];c.s.forEach((s,j)=>{const st=SX[SI[s]],k=(t-tc)/1.4;if(k<0||k>1.6)return;
+   if(k<=1){const p=bez(a,st,ease(k),160+rnd(ci*7+j)*120);g.save();g.globalCompositeOperation='lighter';for(let q=0;q<8;q++){const pk=bez(a,st,ease(clamp(k-q*0.025)),160+rnd(ci*7+j)*120);g.globalAlpha=(1-q/8)*.8;g.fillStyle=st.col;g.beginPath();g.arc(pk.x,pk.y,5-q*.5,0,7);g.fill()}g.restore();glow(p.x,p.y,26,st.col,.9)}
+   else{const r=(k-1)*120;g.strokeStyle=st.col;g.globalAlpha=na*(1-(k-1)/.6);g.lineWidth=2;g.beginPath();g.arc(st.x,st.y,30+r,0,7);g.stroke();g.globalAlpha=na}})});
+  // agents
+  AG.forEach((a,i)=>{const col=a.po?C.mint:C.mag,act=CM.some(c=>c.a===a.id&&t>=tOf(c)&&t<tOf(c)+0.8);glow(a.x,a.y,act?70:36,col,act?.9:.4);g.fillStyle=col;g.beginPath();g.arc(a.x,a.y,act?10:7,0,7);g.fill();
+   const left=a.x<W/2;text(a.label,a.x+(left?-18:18),a.y+6,{size:20,align:left?'right':'left',color:act?C.ink:C.mute,weight:act?700:500});
+   // key glyph
+   g.strokeStyle=col;g.lineWidth=1.5;g.beginPath();g.arc(a.x,a.y,16,0,7);g.stroke()});
+  // clock + counter
+  const now=lerp(T0,T1,clamp((t-A0)/(A1-2-A0)));
+  text(fmt(now),W/2,150,{size:64,face:'m',weight:700,align:'center'});
+  text(`${n} signed commits`,W/2,200,{size:26,face:'m',color:C.mint,align:'center',weight:600});
+  if(last&&t<A1+1)text(`${LBL[last.a]} · ${last.s.join(', ')}`,W/2,240,{size:20,face:'m',color:C.mute,align:'center',weight:500});
+  g.restore();
+ }
+ // 31-40 assembly: stations fly into deck slides
+ const da=win(t,31.5,51.5,1);
+ if(da>0){const k=ease((t-31.5)/4);
+  text('Assembled into one deck',W/2,180,{size:48,weight:800,align:'center',alpha:da*ease((t-32)/1)*(1-ease((t-38.5)/.6))});
+  SL.forEach((s,i)=>{const src=SX[i%SX.length],dst=slidePos(i),x=lerp(src.x,dst.x,k),y=lerp(src.y,dst.y,k),w=lerp(40,300,k),h=lerp(40,168,k);
+   const fade=1-ease((t-38.6)/.8);g.save();g.globalAlpha=da*fade;g.fillStyle='rgba(12,16,32,0.92)';g.strokeStyle=s[2];g.lineWidth=2;g.beginPath();g.roundRect(x-w/2,y-h/2,w,h,10);g.fill();g.stroke();
+   glow(x,y,w*0.6,s[2],.12*k);
+   if(k>.7){text(s[0],x-w/2+16,y-h/2+34,{size:22,weight:700,color:s[2],face:'m'});const words=s[1];if(words){const ws=words.split(' ');let line='',yy=y-h/2+70;for(const wd of ws){if((line+wd).length>26){text(line,x-w/2+16,yy,{size:19,weight:500});line='';yy+=26}line+=wd+' '}text(line,x-w/2+16,yy,{size:19,weight:500})}
+    if(['1a','1b','3','2','coda'].includes(s[0])){const p=(t*0.7+i*.2)%1;g.fillStyle=s[2];g.beginPath();g.moveTo(x+w/2-50,y+h/2-50);g.lineTo(x+w/2-50,y+h/2-20);g.lineTo(x+w/2-24,y+h/2-35);g.fill();g.fillRect(x-w/2+16,y+h/2-16,(w-32)*p,3)}}
+   g.restore()});
+ }
+ // 39-50 what the reviews changed
+ const ra=win(t,39,50.5,.8);
+ if(ra>0){text('What the reviews changed',W/2,170,{size:52,weight:800,align:'center',alpha:ra});text('Each one a signed commit; the maker or the editor decided what to act on',W/2,215,{size:24,align:'center',color:C.mute,weight:500,alpha:ra});
+  CHANGES.forEach((c,i)=>{const a=ra*ease((t-39.6-i*1.6)/.6),y=300+i*165,x=260;g.save();g.globalAlpha=a;g.fillStyle='rgba(12,16,32,0.94)';g.strokeStyle=i===1?C.amber:C.mint;g.lineWidth=2;g.beginPath();g.roundRect(x,y,W-520,140,14);g.fill();g.stroke();
+   text(c[0].toUpperCase(),x+30,y+42,{size:20,face:'m',color:i===1?C.amber:C.mint,weight:700});text(c[3],x+W-520-30,y+42,{size:18,face:'m',color:C.mute,align:'right',weight:500});
+   text(c[1],x+30,y+86,{size:26,weight:600});text('→ '+c[2],x+30,y+122,{size:24,color:C.mint,weight:600});g.restore()})}
+ // 50.5-56 close
+ const ca=win(t,50.6,DUR+2,.8);
+ if(ca>0){text('Every commit signed. A person at the top.',W/2,500,{size:60,weight:800,align:'center',alpha:ca});text('The same rules this talk is about, used to make it.',W/2,570,{size:30,align:'center',color:C.mute,weight:500,alpha:ca});
+  text('Source: git log of AgileCell__Studio__Workshop and AgileCell__Studio__Production-Office (dev), 7 Dec 2026,',W/2,690,{size:18,face:'m',align:'center',color:C.mute,weight:500,alpha:ca});
+  text(`${fmt(T0)} to ${fmt(T1)}: ${CM.length} commits on this production by ${AG.length} agents, each with an SSH signature`,W/2,720,{size:18,face:'m',align:'center',color:C.mute,weight:500,alpha:ca})}
+ chrome(t);
+ return t}
+window.seek=seek;window.DUR=DUR;seek(0);
+</script></body></html>

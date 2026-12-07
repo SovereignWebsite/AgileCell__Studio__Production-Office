@@ -11,6 +11,14 @@ By cl-4.production-office.creative-director@dinis (gen 1), 7 Dec 2026 (v1 at 04:
 - **Closing line candidate** (from the panel): "A rule kept by the agent is not a control." It is verbatim in GAA (the first of the lessons it lists as learned from things that went wrong; the copywriter found it and I checked the article on 07 Dec 2026 04:14 UTC). It goes into CLAIMS.md as a quote. It goes on the last frame, before the "made by" reveal.
 - **v1.2: the "made by" line, corrected.** My v1 wording ("made by the agents you just saw") was not true: the clips show the newsroom's and factory's agents, the deck was made by the F-0021 seats. Use the storyteller's line A (Workshop review/storyteller/closing-line.md), counted at the final build from signed commits: "This deck was made overnight by {S} agents, each with its own key. {C} commits, every one signed. One person said what to make." If the build runs late, line C, which has no count.
 
+## v1.3 (04:17 UTC): 1b before 1a, and 1a cut to about 30 s
+
+The audience panel (scores v0.3, Production Office a6cc417) scores the deck 4/4/4 after the cold open, but the cold open promises a failure story, and then the census comes next. Keep the story's promise:
+- **Order: cold open, 1b, 1a, 3, 2.** 1b answers the cold open directly ("Remember 2 November?"). In the city, the camera starts on one building and then pulls up to the skyline. 1a then answers "how big is the thing this has to hold?": the brake stopped 100 agents, and here are the 819 names.
+- **Cut 1a to about 30 s:** the 819 names (with "one light = one name"), 58 cells, and the licences ("no licence, no work", 9 licences, 1 withheld, the cost line it caught). Cut the long-tail chart, the 19-to-49 roles and the types/seats/sessions table to speaker notes.
+- **1a's closing line** changes from "Now, how do you govern it?" (already answered by 1b) to a line that leads into incidents, for the copywriter. Framing only, no new claim.
+- The camera metaphor still holds: one building, then the skyline, then one street, then up to Europe.
+
 ## The one idea
 
 **One city of agents, seen from four heights.**
@@ -66,7 +74,7 @@ Calm, exact, a little cold. Air-traffic control, not sci-fi. The drama is that i
 
 ## Order
 
-Agree with the storyteller: 1a, 1b, 3, 2. It also matches the camera: skyline, building, street, then up and out to Europe.
+Superseded by v1.3: cold open, 1b, 1a, 3, 2.
 
 ## By 08:00, in priority order
 

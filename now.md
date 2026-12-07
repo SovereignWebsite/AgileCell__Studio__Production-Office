@@ -7,6 +7,7 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B3 the account split with c.productions.
 
 ## Log
+- 7 Dec 13:14: B12: Yours to keep's release is ready but for the tag; film-lead sessions can't push tags; to Dinis or a.factory.
 - 7 Dec 04:07: F-0021 Black Hat: creative director seat (cl-4.production-office.creative-director) joined the Workshop for this delivery; direction in productions/black-hat/creative-direction/DIRECTION.md.
 - 1 Dec 16:26: Padel plays v0.5 to Dinis via cl-1.conductor.studio, with the posting choice.
 - 1 Dec 15:49: Padel plays v0.1 built and in review; Instagram choice and the cell's root-file policy to Dinis.

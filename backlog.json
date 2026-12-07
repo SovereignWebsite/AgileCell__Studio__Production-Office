@@ -62,9 +62,9 @@
     },
     {
       "id": "B12",
-      "what": "GitHub releases for account A's cells: Dinis said go (1 Dec about 01:30) on a.factory's release.yml in the cell template (signed tag video-v<N> after Dinis approves that exact version, then a draft release that Dinis publishes); decisions/2026-12-01__release-workflow.md. Until it lands: Yours to keep video-v1 by Dinis by hand",
+      "what": "GitHub releases for account A's cells: release.yml has landed in Sovereign creation (org apply 95a3080); releases/video-v1.json on dev (c8d6f6d) names the render and Dinis's own take from a public single-purpose release vault; the signed tag video-v1 is made, but film-lead sessions cannot push tags (HTTP 403). Waiting on Dinis or a.factory to push the tag or allow tag pushes (13:14, 7 Dec)",
       "status": "doing",
-      "owner": "a.factory; Dinis merges"
+      "owner": "Dinis or a.factory"
     },
     {
       "id": "B10",

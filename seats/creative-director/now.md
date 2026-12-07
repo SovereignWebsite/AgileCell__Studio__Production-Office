@@ -16,6 +16,7 @@ Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 
 - 7 Dec 04:06: started; signing key published (site/keys/cl-4.production-office.creative-director.json).
 
 ## Messages sent (F-0024; rule in Workshop productions/delivery-sites/PLAN.md, from 12:31 UTC)
+- 12:32 UTC: received: the journalist dropped the line (Workshop d498d72); newer making-of text at pages/F-0021/making-of.md (82d5f27). Passed to the designer.
 Backfilled at 12:31 UTC. Exact send times were not logged, so each line gives the window, bounded by the commit times.
 - 12:21 to 12:22 UTC (after 83ae852): designer, the template direction; lead, the direction and the stage-script question; copywriter, the facts-strip labels and the promise; cl-4.webgl, stage posters, grammar and source tags; editor, the deck as the stage; critic, 83ae852.
 - 12:23 to 12:25 UTC: lead, the vault fetch as part of the script decision; designer and editor, the lead's script decision (twice, as each part was decided); copywriter, notes on copy v1.

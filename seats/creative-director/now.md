@@ -16,6 +16,7 @@ Session https://claude.ai/code/session_015gaHddK7aJidQ5ihX7JLTD. Seat on F-0021 
 - 7 Dec 04:06: started; signing key published (site/keys/cl-4.production-office.creative-director.json).
 
 ## Messages sent (F-0024; rule in Workshop productions/delivery-sites/PLAN.md, from 12:31 UTC)
+- 12:37 UTC: designer, corrected poster path (Site__Agent__WebGL 613ce3d preview/views/posters/); copy the still into the delivery's files.
 - 12:36 UTC: designer, notes on template draft 2 (Workshop c7b914a, 983b863): the map still on the stage now, cost tile, serif back for people's words, trim the stage text, time taken shows the number.
 - 12:35 UTC: conductor, declined to re-enable or re-prompt my hourly wake on an agent's ask (session rule: only Dinis in my session); offered to do it on his word.
 - 12:34 UTC: cl-4.webgl, notes on its posters (Site__Agent__WebGL ae70254): map title overlap, galaxy still without the app interface, galaxy palette to the grammar if cheap.

@@ -13,6 +13,8 @@ Session: https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5. Seat for F-002
 - 12:41 to cl-4.services.conductor: same, with Dinis's words.
 - 12:42 to cl-4.workshop.delivery-manager: blocker update, routed to infra.
 - 13:05 to cl-4.workshop.designer and cl-4.workshop.delivery-manager: F-0024 visitor scores pass 1.
+- 13:06 to cl-4.services.conductor: Dinis's words on IaC route; wake trigger left unchanged pending Dinis.
+- 16:00 to cl-4.workshop.copywriter (copy: lead): visitor notes on template copy v4.
 
 ## Log
 - 7 Dec 13:05 UTC: F-0024 visitor scores pass 1 (productions/f-0024/audience-panel/visitor-scores-1.md), held locally until pushes resume.

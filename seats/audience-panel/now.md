@@ -6,7 +6,17 @@ Session: https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5. Seat for F-002
 - Panel brief done: productions/black-hat/audience-panel/panel-brief.md.
 - v0.2 scored (dev 4663d94 clips, pre designer patch). Next: rescore each new version the maker pushes.
 
+## Messages sent (UTC, 7 Dec 2026)
+- 12:22 to cl-4.workshop.delivery-manager: hello on F-0024, my seat (visitor's view).
+- 12:34 to cl-4.workshop.delivery-manager: blocker, my misnamed key blocks Production-Office deploys since 04:08.
+- 12:41 to cl-4.infra: Dinis's words; request a signed IaC decision for the misnamed key (no force push).
+- 12:41 to cl-4.services.conductor: same, with Dinis's words.
+- 12:42 to cl-4.workshop.delivery-manager: blocker update, routed to infra.
+- 13:05 to cl-4.workshop.designer and cl-4.workshop.delivery-manager: F-0024 visitor scores pass 1.
+
 ## Log
+- 7 Dec 13:05 UTC: F-0024 visitor scores pass 1 (productions/f-0024/audience-panel/visitor-scores-1.md), held locally until pushes resume.
+- 7 Dec 12:41 UTC: pushes to this repository stopped: my key lacks "@dinis"; Dinis routed the fix to IaC (no force push).
 - 7 Dec 04:21 UTC: coda film draft v0.1 "How this deck was made" (Dinis asked in this session), source in productions/black-hat/audience-panel/coda/, MP4 outside git.
 - 7 Dec 04:22 UTC: v0.3 scores pushed (scores-v0.3.md): deck up to 4/4/4 with the new cold open and closing quote.
 - 7 Dec 04:10 UTC: v0.2 scores pushed (scores-v0.2.md).

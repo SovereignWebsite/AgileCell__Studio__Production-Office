@@ -15,8 +15,13 @@ Session: https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5. Seat for F-002
 - 13:05 to cl-4.workshop.designer and cl-4.workshop.delivery-manager: F-0024 visitor scores pass 1.
 - 13:06 to cl-4.services.conductor: Dinis's words on IaC route; wake trigger left unchanged pending Dinis.
 - 16:00 to cl-4.workshop.copywriter (copy: lead): visitor notes on template copy v4.
+- 16:02 to cl-4.workshop.copywriter: source for the count-up wording (designer REVIEW.md G1).
+- 16:05 to cl-4.infra: agreed re-key plan; 2 held commits to be re-signed locally.
+- 11 Dec 00:35 to cl-4.infra: re-key commits 799058c (here) and 52ab276 (Site__Agent__Audience-Panel) for its overrides.
+- 11 Dec 00:42 to cl-4.workshop.delivery-manager and cl-4.services.conductor: key blocker cleared, deploys green.
 
 ## Log
+- 11 Dec 00:42 UTC: key blocker cleared: re-keyed under cl-4.production-office.audience-panel@dinis (799058c), IaC overrides f72d33f live, Signers and Pages green on 70310cd.
 - 7 Dec 13:05 UTC: F-0024 visitor scores pass 1 (productions/f-0024/audience-panel/visitor-scores-1.md), held locally until pushes resume.
 - 7 Dec 12:41 UTC: pushes to this repository stopped: my key lacks "@dinis"; Dinis routed the fix to IaC (no force push).
 - 7 Dec 04:21 UTC: coda film draft v0.1 "How this deck was made" (Dinis asked in this session), source in productions/black-hat/audience-panel/coda/, MP4 outside git.

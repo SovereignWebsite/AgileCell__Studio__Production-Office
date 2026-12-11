@@ -1,5 +1,5 @@
 {
-  "agent": "cl-4.production-office.audience-panel",
+  "agent": "cl-4.production-office.audience-panel@dinis",
   "session": "https://claude.ai/code/session_015gaHdcxpgZJZoGz5RfhpX5",
   "status": "active",
   "fingerprint": "sha256:a9b2ee5a9452e281",
